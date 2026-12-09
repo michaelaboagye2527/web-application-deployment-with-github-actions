@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f7fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #007BFF;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #f0f0f0;
+      margin-top: 2rem;
+    }
+
+    a {
+      color: #007BFF;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Contact Information</h1>
+  </header>
+
+  <main>
+    <div class="contact-container">
+      <div class="contact-card">
+        <h2>Email Us</h2>
+        <p>info@example.com</p>
+      </div>
+      <div class="contact-card">
+        <h2>Call Us</h2>
+        <p>+1 (234) 567-890</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <a href="/">← Back to Home</a>
+  </footer>
+</body>
+</html>
